@@ -19,13 +19,13 @@
   "tue": {
    "pm": {
     "type": "Easy",
-    "add": "30 min walk or bike, zone 2"
+    "add": "5:30pm: 30 min walk or bike, zone 2"
    }
   },
   "wed": {
-   "am": {
+   "pm": {
     "type": "WL",
-    "add": "snatch technique to 60% + POLP press 60 + Mahi RMU"
+    "add": "6:30pm: snatch technique to 60% + POLP press 60 + Mahi RMU"
    }
   },
   "thu": {
@@ -60,7 +60,8 @@
   "Josh (1 Dec): bench Thursday as usual, and press during the week. Press goes Wed after the light WL, keeping bench and press on separate days. Both rows as written in the workbook; logging a short set is fine and the workbook repeats the weight.",
   "Mahi Strict HSPU Capacity start moves from Mon 7 Dec to Mon 14 Dec so only one skill program runs during the return. RMU wk 1 is spread over this week instead of being repeated.",
   "12 Dec in-house comp (Josh, 1 Dec): do it light, for fun. No max lifts; pace or scale high-rep leg events. Only if the next 10 days are symptom-free.",
-  "Next week (7–13 Dec), agreed outline: class at about 70% effort scaling high-rep squats, lunges and jumps; WL singles to about 75% Mon and 80% Wed; POLP press Mon and bench Thu as the workbook says; Sat comp light; Sun Mahi RMU wk 2 s1."
+  "Next week (7–13 Dec), agreed outline: class at about 70% effort scaling high-rep squats, lunges and jumps; WL singles to about 75% Mon and 80% Wed; POLP press Mon and bench Thu as the workbook says; Sat comp light; Sun Mahi RMU wk 2 s1.",
+  "Josh (1 Dec): Tue easy session at 5:30pm; Wed PM instead of AM (6:30pm WL slot, no 5:30pm CF). Press stays Wed after the snatch work."
  ],
  "week_card": {
   "block": {
@@ -186,7 +187,7 @@
    "date": "1 Dec",
    "streams": [
     {
-     "label": "Easy session — walk or bike, 30 min",
+     "label": "Easy session (5:30pm) — walk or bike, 30 min",
      "accent": "lim",
      "text": "30 min easy walk or bike, zone 2 (128–135 bpm, stay under 135).\n+ 10 min mobility.\n\n→ No class today. It should feel easy the whole way. Drink well through the day.",
      "loads": []
@@ -198,8 +199,8 @@
    "date": "2 Dec",
    "streams": [
     {
-     "label": "Weightlifting (5:30am) — technique only, then POLP press + Mahi RMU",
-     "text": "Class: Snatch to 90%+, Snatch Balance, POLP Back Squat.\n\nYour version:\nA. Snatch: singles and doubles, building to 60%, crisp positions only.\nB. POLP Press (Phase 2, wk 9): 46 × 5, 53 × 3, then 3 × 5 @ 60.\nC. Mahi Kipping RMU Foundations: week 1, session 2, at about two thirds of the sets.\n\n→ No heavy snatches, no snatch balance, no back squat. Skip the 5:30pm WOD.\n→ Press: attempt the row as written. If a set comes up short, log it; the workbook repeats the weight.",
+     "label": "Weightlifting (6:30pm) — technique only, then POLP press + Mahi RMU",
+     "text": "Class: Snatch to 90%+, Snatch Balance, POLP Back Squat.\n\nYour version:\nA. Snatch: singles and doubles, building to 60%, crisp positions only.\nB. POLP Press (Phase 2, wk 9): 46 × 5, 53 × 3, then 3 × 5 @ 60.\nC. Mahi Kipping RMU Foundations: week 1, session 2, at about two thirds of the sets.\n\n→ No heavy snatches, no snatch balance, no back squat. No 5:30pm CF class this week.\n→ Press: attempt the row as written. If a set comes up short, log it; the workbook repeats the weight.",
      "loads": [
       {
        "lift": "Snatch",
