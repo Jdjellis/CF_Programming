@@ -1,0 +1,292 @@
+{
+ "week_of": "30 Nov – 6 Dec 2026",
+ "week_start": "2026-11-30",
+ "source": "Competitors Programming PDF 30 Nov – 6 Dec 26 (WL block wk 8/9). Return week after missed training.",
+ "maxes_note": "snatch 90, power snatch 85, split jerk 124 (C&J limiter), clean 130; POLP from the workbook",
+ "focus": [
+  "Return week: technique and easy movement only, nothing heavy, grinding or high-rep on the legs",
+  "POLP: press wk9 60 Wed, bench wk9 99 Thu (upper body only); back squat and deadlift wait until 14 Dec",
+  "Mahi RMU wk 1 s2 Wed and s3 Sun at reduced volume; HSPU EMOM 6 × 3s Sun",
+  "Stop and back off if muscle pain or anything unusual comes back"
+ ],
+ "summary": {
+  "mon": {
+   "pm": {
+    "type": "Rest",
+    "add": "rest (done)"
+   }
+  },
+  "tue": {
+   "pm": {
+    "type": "Easy",
+    "add": "30 min walk or bike, zone 2"
+   }
+  },
+  "wed": {
+   "am": {
+    "type": "WL",
+    "add": "snatch technique to 60% + POLP press 60 + Mahi RMU"
+   }
+  },
+  "thu": {
+   "pm": {
+    "type": "Gym + Comp",
+    "add": "gymnastics skill + POLP bench 99; skip WOD"
+   }
+  },
+  "fri": {
+   "am": {
+    "type": "Rest",
+    "add": "rest or 20–30 min easy bike"
+   }
+  },
+  "sat": {
+   "am": {
+    "type": "WL",
+    "add": "power snatch + C&J technique to 70%"
+   }
+  },
+  "sun": {
+   "am": {
+    "type": "Open gym",
+    "add": "Mahi RMU wk1 s3 + HSPU EMOM 6 × 3s"
+   }
+  }
+ },
+ "decisions": [
+  "Last week: Mon Performance + POLP press 58, Tue C&J catch-up, Wed POLP BS 153 (5/5/4); Thu–Sun missed (unwell after the Long Hard Night plus heavy lifting). Details in the project thread.",
+  "By Tue 1 Dec Josh felt much better and was cleared to ease back in, guided by symptoms.",
+  "This week is technique and easy movement only (Josh agreed 1 Dec). No POLP back squat or deadlift until 14 Dec; no class WODs, rowing or heavy squats.",
+  "Josh (1 Dec): bench Thursday as usual, and press during the week. Press goes Wed after the light WL, keeping bench and press on separate days. Both rows as written in the workbook; logging a short set is fine and the workbook repeats the weight.",
+  "Mahi Strict HSPU Capacity start moves from Mon 7 Dec to Mon 14 Dec so only one skill program runs during the return. RMU wk 1 is spread over this week instead of being repeated.",
+  "12 Dec in-house comp (Josh, 1 Dec): do it light, for fun. No max lifts; pace or scale high-rep leg events. Only if the next 10 days are symptom-free.",
+  "Next week (7–13 Dec), agreed outline: class at about 70% effort scaling high-rep squats, lunges and jumps; WL singles to about 75% Mon and 80% Wed; POLP press Mon and bench Thu as the workbook says; Sat comp light; Sun Mahi RMU wk 2 s1."
+ ],
+ "week_card": {
+  "block": {
+   "name": "Block 1 · Weightlifting peak",
+   "types": [
+    "build",
+    "build",
+    "build",
+    "backoff",
+    "heavy",
+    "heavy",
+    "heavy",
+    "heavy",
+    "comp"
+   ],
+   "current": 8,
+   "label": "return",
+   "intent": "Return week: technique, easy movement and upper-body POLP only. Nothing heavy or grinding on the legs. If muscle pain comes back, stop and check in.",
+   "next": "Block 2 · gymnastics + strength from 14 Dec"
+  },
+  "events": [
+   {
+    "name": "In-house comp (light, for fun)",
+    "date": "2026-12-12"
+   }
+  ],
+  "priorities": [
+   {
+    "name": "Recovery",
+    "dose": "easy zone 2 Tue (and Fri optional), rest Mon"
+   },
+   {
+    "name": "Weightlifting",
+    "dose": "technique only: Wed to 60%, Sat to 70%"
+   },
+   {
+    "name": "POLP",
+    "dose": "press Wed · bench Thu (as written)"
+   },
+   {
+    "name": "Ring MU",
+    "dose": "Mahi RMU wk1 s2 Wed, s3 Sun (reduced volume)"
+   },
+   {
+    "name": "HSPU",
+    "dose": "EMOM 6 × 3s Sun"
+   }
+  ],
+  "parked": "POLP back squat + deadlift, class WODs, rowing, heavy squats, Mahi HSPU (from 14 Dec)",
+  "protect": [
+   {
+    "day": "tue",
+    "si": 0,
+    "text": "Easy zone 2, 30 min"
+   },
+   {
+    "day": "wed",
+    "si": 0,
+    "text": "POLP press 60 × 3×5"
+   },
+   {
+    "day": "thu",
+    "si": 1,
+    "text": "POLP bench 99 × 3×5"
+   }
+  ],
+  "limiters": [
+   {
+    "name": "Overhead press",
+    "touches": [
+     {
+      "day": "wed",
+      "si": 0,
+      "text": "POLP press 60"
+     }
+    ]
+   },
+   {
+    "name": "Ring MU",
+    "touches": [
+     {
+      "day": "wed",
+      "si": 0,
+      "text": "Mahi RMU wk1 s2"
+     },
+     {
+      "day": "sun",
+      "si": 0,
+      "text": "Mahi RMU wk1 s3"
+     }
+    ]
+   },
+   {
+    "name": "HSPU",
+    "touches": [
+     {
+      "day": "sun",
+      "si": 0,
+      "text": "EMOM 6 × 3s"
+     }
+    ]
+   }
+  ],
+  "season_link": {
+   "label": "Season plan and goals",
+   "url": "https://claude.ai/artifact/7nJT873MwgDdJxqVM2vU7q"
+  }
+ },
+ "days": [
+  {
+   "day": "Mon",
+   "date": "30 Nov",
+   "streams": [
+    {
+     "label": "Rest — done",
+     "text": "Rest day.",
+     "loads": []
+    }
+   ]
+  },
+  {
+   "day": "Tue",
+   "date": "1 Dec",
+   "streams": [
+    {
+     "label": "Easy session — walk or bike, 30 min",
+     "accent": "lim",
+     "text": "30 min easy walk or bike, zone 2 (128–135 bpm, stay under 135).\n+ 10 min mobility.\n\n→ No class today. It should feel easy the whole way. Drink well through the day.",
+     "loads": []
+    }
+   ]
+  },
+  {
+   "day": "Wed",
+   "date": "2 Dec",
+   "streams": [
+    {
+     "label": "Weightlifting (5:30am) — technique only, then POLP press + Mahi RMU",
+     "text": "Class: Snatch to 90%+, Snatch Balance, POLP Back Squat.\n\nYour version:\nA. Snatch: singles and doubles, building to 60%, crisp positions only.\nB. POLP Press (Phase 2, wk 9): 46 × 5, 53 × 3, then 3 × 5 @ 60.\nC. Mahi Kipping RMU Foundations: week 1, session 2, at about two thirds of the sets.\n\n→ No heavy snatches, no snatch balance, no back squat. Skip the 5:30pm WOD.\n→ Press: attempt the row as written. If a set comes up short, log it; the workbook repeats the weight.",
+     "loads": [
+      {
+       "lift": "Snatch",
+       "scheme": "build in singles/doubles to 60%",
+       "load": "45 / 49.5 / 54 kg (50 / 55 / 60%)",
+       "base": "snatch 1RM 90 kg"
+      },
+      {
+       "lift": "POLP Press",
+       "scheme": "46 × 5, 53 × 3, then 3 × 5",
+       "load": "60 kg (POLP wk9, 3 × 5)",
+       "base": "POLP workbook, week 9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "Thu",
+   "date": "3 Dec",
+   "streams": [
+    {
+     "label": "Skill & Strength (5:30pm) — gymnastics as skill",
+     "text": "A. Gymnastics week 20: rope climbs, a few at low intensity.\nB. 6 rounds OTM:\nM1: 1–2 legless rope climbs (or standard)\nM2: 10 ring Y raises\nM3: 20 hollow rocks\nM4: 5 banded front levers\nM5: 3 slow ring dips\nM6: rest\n\n→ Easy, skill quality only. Do 4 rounds instead of 6 if it's feeling like work.",
+     "loads": []
+    },
+    {
+     "label": "Comp class (6:30pm) — POLP bench only, SKIP the WOD",
+     "text": "A. POLP Bench Press.\nB. For time (400 m runs, 27/21/15 chest-to-bar, 9 muscle-ups, burpees, toes-to-bar; 30 min cap).\n\n→ Bench only. The WOD's runs and burpees are skipped this week.\n→ Bench: attempt the row as written. If a set comes up short, log it; the workbook repeats the weight.",
+     "loads": [
+      {
+       "lift": "POLP Bench Press",
+       "scheme": "77 × 5, 88 × 3, then 3 × 5",
+       "load": "99 kg (POLP wk9, 3 × 5)",
+       "base": "POLP workbook, week 9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "Fri",
+   "date": "4 Dec",
+   "streams": [
+    {
+     "label": "Rest — optional easy bike 20–30 min",
+     "accent": "lim",
+     "text": "Rest, or 20–30 min easy bike under 135 bpm.\n\n→ Only if you feel fresh. Rest wins if in doubt.",
+     "loads": []
+    }
+   ]
+  },
+  {
+   "day": "Sat",
+   "date": "5 Dec",
+   "streams": [
+    {
+     "label": "Weightlifting (8am) — technique to 70%",
+     "text": "Class: Power Snatch 5 × 1 × 80%, C&J to 90%+, Front Squat heavy single.\n\nYour version:\nA. Power Snatch: singles building to 70%.\nB. Clean & Jerk: singles building to 70%.\n\n→ No front squat today and no 7am class. Leave every lift feeling like you had plenty more.",
+     "loads": [
+      {
+       "lift": "Power Snatch",
+       "scheme": "1 @ 60/65/70%",
+       "load": "51 / 55.5 / 59.5 kg",
+       "base": "power snatch 1RM 85 kg"
+      },
+      {
+       "lift": "Clean & Jerk",
+       "scheme": "1 @ 60/65/70%",
+       "load": "74.5 / 80.5 / 87 kg",
+       "base": "split jerk 1RM 124 kg (the limiter over clean 130)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": "Sun",
+   "date": "6 Dec",
+   "streams": [
+    {
+     "label": "Open gym — Mahi RMU wk 1 s3 + HSPU EMOM",
+     "accent": "lim",
+     "text": "Mahi Kipping RMU Foundations: week 1, session 3 (follow the Mahi app, at about two thirds of the sets).\n\nHSPU EMOM: 6 min × 3 strict HSPU.\n\n→ No row this week. Stop the EMOM early if a rep slows.",
+     "loads": []
+    }
+   ]
+  }
+ ]
+}

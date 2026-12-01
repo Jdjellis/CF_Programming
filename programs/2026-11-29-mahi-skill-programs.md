@@ -12,7 +12,7 @@ sessions_per_week: 3 (paired, ~60 min)
 | Program | Length | Per week | Dates |
 |---|---|---|---|
 | Kipping Ring Muscle Up Foundations | 8 wk | 3 × 30 min | Sun 29 Nov 2026 – ~24 Jan 2027 |
-| Strict Handstand Push Up Capacity | 10 wk | 3 × 30 min | Mon 7 Dec 2026 – ~21 Feb 2027 (replaces the Sunday HSPU EMOM) |
+| Strict Handstand Push Up Capacity | 10 wk | 3 × 30 min | Mon 14 Dec 2026 – ~28 Feb 2027 (replaces the Sunday HSPU EMOM; moved from 7 Dec on 1 Dec) |
 | Bar Muscle Up Capacity | 8 wk | 2 (Josh's recollection; page didn't load) | Mon 25 Jan – ~21 Mar 2027 (takes the RMU slot) |
 
 Rules:
@@ -26,3 +26,4 @@ Rules:
 
 ## Log
 - 2026-11-24 — Sequence agreed. Sun 29 Nov = RMU wk 1 s1 (replaces MU drills); HSPU EMOM continues 29 Nov and 6 Dec.
+- 2026-12-01 — Return week after missed training: RMU wk 1 s2 Wed 2 Dec and s3 Sun 6 Dec at reduced volume; wk 2 from Sun 13 Dec. Strict HSPU Capacity start moved to Mon 14 Dec.

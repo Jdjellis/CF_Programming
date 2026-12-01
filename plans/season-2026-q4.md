@@ -5,6 +5,7 @@ Weekly plans follow this. Change it here (and republish the page) before changin
 
 ## Block 1: weightlifting peak, to the gym's in-house comp Sat 12 Dec (WL block wk 2–9)
 (24 Nov: Josh will do the in-house comp, not an actual WL comp. Skill work is not reduced in comp week.)
+(1 Dec: Josh missed late-Nov training. Week of 30 Nov = technique + easy movement, POLP press/bench only; week of 7 Dec = class at ~70%, WL to 75–80%; BS/DL resume 14 Dec. 12 Dec comp done light, for fun. Mahi HSPU starts 14 Dec.)
 Priority: 1 WL block (Mon/Wed/Sat as written) · 2 POLP as class programs (all 5 lifts; max 2/day; never bench+press together; wk 4 = 3x5 @ 65%) · 3 Row 5K S1+S2 (comp week S2 only; no running) · 4 HSPU 1x/wk · 5 front squat extras 1x/wk.
 Cut order on a flat day: class metcon effort → squat extras → Row S2 → HSPU volume. Never the WL sessions.
 
