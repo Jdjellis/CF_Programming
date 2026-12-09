@@ -18,20 +18,20 @@
   },
   "tue": {
    "pm": {
-    "type": "Perf",
-    "add": "5:30pm: Mahi RMU wk1 s1, then OTM at min reps"
+    "type": "Rest",
+    "add": "rested (moved to Wed double)"
    }
   },
   "wed": {
-   "am": {
-    "type": "WL",
-    "add": "5:30am: to 70% + snatch balance 54 + POLP press 61"
+   "pm": {
+    "type": "Perf + WL",
+    "add": "5:30pm AMRAP cruise; 6:30pm WL to 70% + POLP press 61"
    }
   },
   "thu": {
    "pm": {
     "type": "Gym + Comp",
-    "add": "Mahi RMU wk1 s2; comp part B for quality"
+    "add": "Mahi RMU wk1 s1; comp part B for quality"
    }
   },
   "fri": {
@@ -49,7 +49,7 @@
   "sun": {
    "am": {
     "type": "Open gym",
-    "add": "Mahi RMU wk1 s3"
+    "add": "Mahi RMU wk1 s2"
    }
   }
  },
@@ -60,7 +60,8 @@
   "Josh (8 Dec): Tue moves to the 5:30pm class.",
   "Mahi RMU restarts at wk 1 s1 (no sessions were done); Strict HSPU Capacity starts Mon 14 Dec.",
   "Sat comp (Josh, 7 Dec): one heavy single on each lift, decided on the day; no max attempts.",
-  "Deadlift and heavy front squat wait until 14 Dec; rowing stays parked."
+  "Deadlift and heavy front squat wait until 14 Dec; rowing stays parked.",
+  "Josh (9 Dec): rested Tue; Wed becomes the PM double (5:30pm Performance cruise without deadlift, 6:30pm WL + press). Mahi RMU wk1 s1 Thu, s2 Sun; s3 rolls to next week so sessions stay on non-consecutive days."
  ],
  "week_card": {
   "block": {
@@ -98,7 +99,7 @@
    },
    {
     "name": "Ring MU",
-    "dose": "Mahi RMU wk1 s1 Tue, s2 Thu, s3 Sun"
+    "dose": "Mahi RMU wk1 s1 Thu, s2 Sun (s3 next week)"
    },
    {
     "name": "Class",
@@ -114,7 +115,7 @@
    },
    {
     "day": "wed",
-    "si": 0,
+    "si": 1,
     "text": "POLP press 61 × 3×5"
    },
    {
@@ -129,7 +130,7 @@
     "touches": [
      {
       "day": "wed",
-      "si": 0,
+      "si": 1,
       "text": "POLP press 61"
      }
     ]
@@ -138,19 +139,14 @@
     "name": "Ring MU",
     "touches": [
      {
-      "day": "tue",
+      "day": "thu",
       "si": 0,
       "text": "Mahi RMU wk1 s1"
      },
      {
-      "day": "thu",
-      "si": 0,
-      "text": "Mahi RMU wk1 s2"
-     },
-     {
       "day": "sun",
       "si": 0,
-      "text": "Mahi RMU wk1 s3"
+      "text": "Mahi RMU wk1 s2"
      }
     ]
    }
@@ -202,13 +198,13 @@
    "date": "8 Dec",
    "streams": [
     {
-     "label": "Mahi (before 5:30pm class) — Kipping RMU Foundations, wk 1 session 1",
+     "label": "Mahi — SKIP: rested; RMU wk 1 s1 moves to Thu",
      "accent": "lim",
      "text": "Mahi Kipping RMU Foundations, wk 1 session 1 (in the Mahi app).\n\n→ Do it first, fresh, then go into class.",
      "loads": []
     },
     {
-     "label": "Performance (5:30pm) — minimum reps, ~70% effort",
+     "label": "Performance (5:30pm) — SKIP: rested",
      "text": "30 min OTM:\nM1: 1-3 Rope Climbs\nM2: 8-16 Calorie Echo Bike\nM3: 4-8 Weighted Pull Ups (10/5kg)\nM4: 8-16 Burpees\nM5: 8-16 Calorie Ski\nM6: Rest\n*Ensure you maintain the minimum and aim to keep consistent.\n\n→ Stay at the bottom of each rep range. Skip the Comp Extra's 5k row test (rowing parked).",
      "loads": []
     }
@@ -219,8 +215,13 @@
    "date": "9 Dec",
    "streams": [
     {
-     "label": "Weightlifting (5:30am) — to 70%, then POLP press",
-     "text": "(0 - 15 min)\nA. Snatch:\n(1+1) x 50%, 60%, 70%, 70%, 70%\n\n(15 - 30 min)\nB. Clean + Jerk:\n(1+1) x 50%, 60%, 70%, 70%, 70%\n\n(30 - 38 min)\nC. Snatch Balance:\n3 x 3 x 60% (of Snatch)\n\n(38 - 45 min)\nMobility\n\nThen: POLP Press wk10.\n\n→ Skip the PM class this week (deadlift is still out; the PDF says skip or cruise).\n→ Press: attempt the row as written; log what you get.",
+     "label": "Performance (5:30pm) — cruise the AMRAP, skip the deadlift",
+     "text": "A. In 15 minutes: Deadlift: 3-3-3\nBuild to a 3 where you feel like you could do 6, then do 2 more sets of 3 at 80% of that.\n\nB. 13 min AMRAP:\n30 alt DB Snatch (22.5/15kg)\n30 V Ups\n300m Run\n*If you can't touch your feet higher than your head modify to single leg.\n\n→ Skip part A (deadlift is out until 14 Dec); use the time to warm up for WL.\n→ Part B at ~70% effort: steady, nose-breathing pace. Save the legs for the 6:30 WL.",
+     "loads": []
+    },
+    {
+     "label": "Weightlifting (6:30pm) — to 70%, then POLP press",
+     "text": "(0 - 15 min)\nA. Snatch:\n(1+1) x 50%, 60%, 70%, 70%, 70%\n\n(15 - 30 min)\nB. Clean + Jerk:\n(1+1) x 50%, 60%, 70%, 70%, 70%\n\n(30 - 38 min)\nC. Snatch Balance:\n3 x 3 x 60% (of Snatch)\n\n(38 - 45 min)\nMobility\n\nThen: POLP Press wk10.\n\n→ Press: attempt the row as written; log what you get.",
      "loads": [
       {
        "lift": "Snatch",
@@ -255,8 +256,8 @@
    "date": "10 Dec",
    "streams": [
     {
-     "label": "Skill & Strength (5:30pm) — Mahi RMU wk 1 s2, then part B easy",
-     "text": "A. 20 minutes to work on Gymnastics practise of your choice.\n\nB. 16 min AMRAP (for quality)\n5 Banded Front Levers\n5 Weighted Bar Dips\n5 sec L-Tuck on Parallettes\n5 sec Chest to Bar Hold (supine grip)\n5 Kipping HSPU for depth (or 5 controlled lowers)\n5 Dragon Flags\n\n→ Part A = Mahi Kipping RMU Foundations, wk 1 session 2. Part B easy.",
+     "label": "Skill & Strength (5:30pm) — Mahi RMU wk 1 s1, then part B easy",
+     "text": "A. 20 minutes to work on Gymnastics practise of your choice.\n\nB. 16 min AMRAP (for quality)\n5 Banded Front Levers\n5 Weighted Bar Dips\n5 sec L-Tuck on Parallettes\n5 sec Chest to Bar Hold (supine grip)\n5 Kipping HSPU for depth (or 5 controlled lowers)\n5 Dragon Flags\n\n→ Part A = Mahi Kipping RMU Foundations, wk 1 session 1. Part B easy.",
      "loads": []
     },
     {
@@ -311,9 +312,9 @@
    "date": "13 Dec",
    "streams": [
     {
-     "label": "Open gym — Mahi RMU wk 1 s3",
+     "label": "Open gym — Mahi RMU wk 1 s2",
      "accent": "lim",
-     "text": "Mahi Kipping RMU Foundations, wk 1 session 3 (in the Mahi app).",
+     "text": "Mahi Kipping RMU Foundations, wk 1 session 2 (in the Mahi app).",
      "loads": []
     }
    ]
