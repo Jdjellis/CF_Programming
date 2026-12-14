@@ -1,0 +1,277 @@
+{
+  "week_of": "14 – 20 Dec 2026",
+  "week_start": "2026-12-14",
+  "source": "Competitors Programming PDF 14 – 20 Dec 26 (testing week; gym closed Sat + Sun). Easing back in: no tests this week.",
+  "maxes_note": "snatch 90, split jerk 124 (C&J limiter), clean 130; POLP from the workbook",
+  "focus": [
+    "No 1RM/3RM/5RM tests; one modest session a day",
+    "POLP press Mon, bench Thu, as written",
+    "Mahi RMU + Strict HSPU start wk 1: Tue, Thu",
+    "WL singles to 70% Wed; rest Fri–Sun"
+  ],
+  "summary": {
+    "mon": {
+      "pm": {
+        "type": "WL",
+        "add": "POLP press 61"
+      }
+    },
+    "tue": {
+      "pm": {
+        "type": "Mahi",
+        "add": "RMU + HSPU wk1 s1; mobility"
+      }
+    },
+    "wed": {
+      "am": {
+        "type": "WL",
+        "add": "snatch + C&J singles to 70%"
+      }
+    },
+    "thu": {
+      "pm": {
+        "type": "Gym + Comp",
+        "add": "Mahi wk1 s2; POLP bench 102"
+      }
+    },
+    "fri": {
+      "am": {
+        "type": "Rest"
+      }
+    },
+    "sat": {
+      "am": {
+        "type": "Rest",
+        "add": "gym closed"
+      }
+    },
+    "sun": {
+      "am": {
+        "type": "Rest",
+        "add": "gym closed"
+      }
+    }
+  },
+  "decisions": [
+    "Last week: POLP bench wk9 99 passed (all 3 sets); press wk10 61 not done, so it's Mon; no Mahi sessions done.",
+    "The gym's testing week is skipped: no back squat, deadlift or bench max, and no snatch/C&J 1RM retry.",
+    "POLP back squat (wk11 157) and deadlift (wk5) wait; their rows are unchanged.",
+    "Mahi RMU and Strict HSPU both start at wk 1, paired Tue + Thu. s3 carries into next week: the gym is shut Sat–Sun and Thu + Fri would be back to back.",
+    "HSPU kept off Mon (POLP press day).",
+    "Class WODs skipped this week except Mon part B (optional) and Tue mobility.",
+    "Josh (14 Dec): agreed the plan as proposed, no push to 75–80% this week."
+  ],
+  "week_card": {
+    "block": {
+      "name": "Block 2 · Gymnastics + strength",
+      "types": [
+        "build"
+      ],
+      "current": 1,
+      "label": "easing in",
+      "intent": "Easing back in: no tests, POLP press + bench only, Mahi RMU + HSPU from wk 1, WL singles to 70%.",
+      "next": "Christmas buffer week, then Mahi s3 + POLP squat/deadlift when cleared"
+    },
+    "events": [],
+    "priorities": [
+      {
+        "name": "Ring MU",
+        "dose": "Mahi RMU wk1 s1 Tue, s2 Thu"
+      },
+      {
+        "name": "Strict HSPU",
+        "dose": "Mahi HSPU wk1 s1 Tue, s2 Thu"
+      },
+      {
+        "name": "POLP",
+        "dose": "press Mon · bench Thu"
+      },
+      {
+        "name": "Weightlifting",
+        "dose": "Wed singles to 70%"
+      }
+    ],
+    "parked": "POLP back squat + deadlift, all max tests, class WODs, rowing",
+    "protect": [
+      {
+        "day": "tue",
+        "si": 0,
+        "text": "Mahi RMU + HSPU wk1 s1"
+      },
+      {
+        "day": "thu",
+        "si": 0,
+        "text": "Mahi RMU + HSPU wk1 s2"
+      }
+    ],
+    "limiters": [
+      {
+        "name": "Ring MU",
+        "touches": [
+          {
+            "day": "tue",
+            "si": 0,
+            "text": "Mahi RMU wk1 s1"
+          },
+          {
+            "day": "thu",
+            "si": 0,
+            "text": "Mahi RMU wk1 s2"
+          }
+        ]
+      },
+      {
+        "name": "Overhead press / HSPU",
+        "touches": [
+          {
+            "day": "mon",
+            "si": 0,
+            "text": "POLP press 61"
+          },
+          {
+            "day": "tue",
+            "si": 0,
+            "text": "Mahi HSPU wk1 s1"
+          },
+          {
+            "day": "thu",
+            "si": 0,
+            "text": "Mahi HSPU wk1 s2"
+          }
+        ]
+      }
+    ],
+    "season_link": {
+      "label": "Season plan and goals",
+      "url": "https://claude.ai/artifact/7nJT873MwgDdJxqVM2vU7q"
+    }
+  },
+  "days": [
+    {
+      "day": "Mon",
+      "date": "14 Dec",
+      "streams": [
+        {
+          "label": "Weightlifting (6:30pm) — POLP press only",
+          "text": "WEIGHTLIFTING\n(0 - 25 min)\nA. Back Squat. Build to a 1, 3 or 5RM.\n\n(25 - 45 min)\nIf you missed the 1RM Clean & Jerk last weekend do that\nor\nPress 1, 3 or 5RM.\n\n*If you did the Back Squat in class:\n4 x 8: Back Rack Elevated Bulgarian Split Squat\n+\n2 Rounds:\n15-25 sec Copenhagen Plank\n\n→ Instead: POLP press wk10 as written. Rack the bar on any grinder and log the reps you got. No squat, no C&J max, no accessories.",
+          "loads": [
+            {
+              "lift": "POLP Press",
+              "scheme": "47 × 5, 54 × 3, then 3 × 5",
+              "load": "61 kg (POLP wk10, 3 × 5)",
+              "base": "POLP workbook, week 10"
+            }
+          ]
+        },
+        {
+          "label": "Performance (5:30pm) — part B optional, skip the test",
+          "text": "PERFORMANCE\nA. Back Squat: 20 minutes to build to a 5RM, 3RM or 1RM.\n*Depending on where you were in your POLP and what you feel like testing.\n*Example build: 5 x 50%, 60%, 3 x 70%, 75%, 2 x 80%, 1 x 85%, 93%, 97%, 1 x Max. If you're going for a 3 or 5 you stay with those reps.\n\nB. 10 min AMRAP:\n5 Strict Pull Ups\n10 Push Ups\n15 Air Squats\n\n→ Skip the back squat test. Part B optional, conversational pace.",
+          "loads": []
+        }
+      ]
+    },
+    {
+      "day": "Tue",
+      "date": "15 Dec",
+      "streams": [
+        {
+          "label": "Mahi — RMU + HSPU wk 1 s1",
+          "accent": "lim",
+          "text": "Mahi Kipping RMU Foundations, wk 1 session 1, then Mahi Strict HSPU Capacity, wk 1 session 1 (in the Mahi app).\n\n→ Muscle-up work first, fresh, then HSPU. About 60 min.",
+          "loads": []
+        },
+        {
+          "label": "Performance — part B mobility only",
+          "text": "PERFORMANCE\nA. For time:\n50/40 Calorie Echo Bike\n25 Box Jumps (step down, 24/20\")\n50 Kettlebell Swings (24/16kg)\n200 Double Unders\n50 Kettlebell Swings (24/16kg)\n25 Box Jumps (step down, 24/20\")\n50/40 Calorie Echo Bike\n\nB. Post: 3 Rounds for quality:\n10 Tall Kneel Arch/reach Backs\n20 sec Side Star Plank Hold\n30 sec Band Assisted Pancake Stretch\n\n→ Skip part A. Do part B after Mahi.",
+          "loads": []
+        }
+      ]
+    },
+    {
+      "day": "Wed",
+      "date": "16 Dec",
+      "streams": [
+        {
+          "label": "Weightlifting (5:30am) — singles to 70%",
+          "text": "WEIGHTLIFTING\n(0 - 20 min)\nA. Deadlift. Build to a 1, 3 or 5RM.\n\n(25 - 45 min)\nIf you missed the 1RM Snatch last weekend do that\nor\nPress 1, 3 or 5RM.\n\n*If you did the Deadlift in class:\nBack Rack Weighted GHD Hip Extension: 4 x 10\n+\n2 Rounds:\n1 min Sorensen Hold\n\n→ Instead: snatch and clean & jerk technique singles, capped at 70%. No deadlift, no maxes.",
+          "loads": [
+            {
+              "lift": "Snatch",
+              "scheme": "singles at 50%, 60%, then 70% × 3",
+              "load": "45 / 54 / 63 kg (50 / 60 / 70%)",
+              "base": "snatch 1RM 90 kg"
+            },
+            {
+              "lift": "Clean + Jerk",
+              "scheme": "singles at 50%, 60%, then 70% × 3",
+              "load": "62 / 74.5 / 87 kg (50 / 60 / 70%)",
+              "base": "split jerk 1RM 124 kg (limiter over clean 130)"
+            }
+          ]
+        },
+        {
+          "label": "Performance — SKIP",
+          "text": "PERFORMANCE\nA. Deadlift: 20 minutes to build to a 5RM, 3RM or 1RM.\n*Depending on where you were in your POLP and what you feel like testing.\n*Example build: 5 x 50%, 60%, 3 x 70%, 75%, 2 x 80%, 1 x 85%, 93%, 97%, 1 x Max. If you're going for a 3 or 5 you stay with those reps.\n\nB. 6 Rounds for time:\n12 Toes to Bar\n6 Overhead Squats (60/42.5kg)\n*11 min time cap\n*Strong target: Sub 5:\n\n→ Skip: one session today.",
+          "loads": []
+        }
+      ]
+    },
+    {
+      "day": "Thu",
+      "date": "17 Dec",
+      "streams": [
+        {
+          "label": "Skill & Strength (5:30pm) — Mahi RMU + HSPU wk 1 s2",
+          "accent": "lim",
+          "text": "SKILL & STRENGTH\nA. 20 minutes to work on Gymnastics practise of your choice.\n\nB. 18 minutes for quality:\n15m Handstand Walk\n5 S leg Box touchdowns\n15 GHD Sit Ups\n5 Walk Walk Complex (1 Wall Walk + Wall Facing HSPU)\n15 Hanging Tucks\n\n→ Use this slot for Mahi Kipping RMU Foundations wk 1 session 2, then Mahi Strict HSPU Capacity wk 1 session 2 (in the Mahi app). Skip part B.",
+          "loads": []
+        },
+        {
+          "label": "Comp class (6:30pm) — POLP bench, skip part B",
+          "text": "COMP CLASS:\nA. Bench Press: Build to a 1, 3 or 5RM.\n\nB. TTTtd #369\nEvery 3 min until you complete 60 Thrusters\n14/11 Cal Row\n12 Kipping HSPU\nAMRAP Thrusters until 2 min mark (52/35kg)\n*5 round cap\n\n→ Instead of the bench test: POLP bench wk10 as written. Skip part B.",
+          "loads": [
+            {
+              "lift": "POLP Bench Press",
+              "scheme": "80 × 5, 91 × 3, then 3 × 5",
+              "load": "102 kg (POLP wk10, 3 × 5)",
+              "base": "POLP workbook, week 10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": "Fri",
+      "date": "18 Dec",
+      "streams": [
+        {
+          "label": "Rest — SKIP the partner AMRAP",
+          "text": "PERFORMANCE\nIn Pairs:\n25 min AMRAP:\n30 Cal Echo Bike\n25 Deadlifts\n20 Chest to Bar Pull Ups\n15 Hang Power Cleans\n10 Bar Muscle Ups\ninto...\n35 Cal Echo Bike\n30 Deadlifts\n25 Chest to Bar Pull Ups\n20 Hang Power Cleans\n15 Bar Muscle Ups\netc...\nAdd 5 reps to each movement per round\nBarbell: (70/47.5kg)\n\n→ Skip. Rest day.",
+          "loads": []
+        }
+      ]
+    },
+    {
+      "day": "Sat",
+      "date": "19 Dec",
+      "streams": [
+        {
+          "label": "Rest — gym closed (Christmas party)",
+          "text": "CLOSED FOR XMAS PARTY\n\n→ Walk and mobility.",
+          "loads": []
+        }
+      ]
+    },
+    {
+      "day": "Sun",
+      "date": "20 Dec",
+      "streams": [
+        {
+          "label": "Rest — gym closed",
+          "text": "CLOSED FOR XMAS PARTY RECOVERY\n\n→ Walk and mobility.",
+          "loads": []
+        }
+      ]
+    }
+  ]
+}
