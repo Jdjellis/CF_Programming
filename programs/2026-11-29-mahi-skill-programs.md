@@ -3,7 +3,7 @@ name: Mahi Movement skill programs (Harriet Roberts)
 status: active
 started: 2026-11-29
 source: Bought by Josh 24 Nov 2026; sessions live in the Mahi app. Coach writes placeholders only, never the exercises.
-current: Kipping RMU Foundations wk 1 s1
+current: Kipping RMU Foundations wk 1 s1; Strict HSPU Capacity wk 1 s1
 sessions_per_week: 3 (paired, ~60 min)
 ---
 
@@ -28,3 +28,4 @@ Rules:
 - 2026-11-24 — Sequence agreed. Sun 29 Nov = RMU wk 1 s1 (replaces MU drills); HSPU EMOM continues 29 Nov and 6 Dec.
 - 2026-12-01 — Return week after missed training: RMU wk 1 s2 Wed 2 Dec and s3 Sun 6 Dec at reduced volume; wk 2 from Sun 13 Dec. Strict HSPU Capacity start moved to Mon 14 Dec.
 - 2026-12-07 — Return-week sessions (wk1 s1–s3) not done; RMU restarts wk 1. Josh rested Tue 8 Dec: s1 Thu 10, s2 Sun 13, s3 next week. Strict HSPU Capacity still from Mon 14 Dec.
+- 2026-12-14 — Week of 7 Dec: no Mahi sessions done (Josh). RMU stays at wk 1 s1; Strict HSPU Capacity wk 1 s1 proposed for this week, paired Tue + Thu; s3 of each carries over.
